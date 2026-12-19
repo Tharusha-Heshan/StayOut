@@ -1,0 +1,10 @@
+# Special tyre rules for single events, on top of the normal rules
+# (at least two different dry compounds in a dry race).
+# Keys: "<year>.<Location>" as in fastf1.get_event_schedule(year)["Location"].
+# Fields: min_stops, max_stint_laps, required_compounds.
+
+["2025.Monaco"]
+min_stops = 2
+
+["2023.Lusail"]
+max_stint_laps = 18

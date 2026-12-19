@@ -1,0 +1,39 @@
+# STAY OUT defaults.
+# Values marked "placeholder" are starting guesses. Step 4 (past races) and
+# Step 7 (backtesting) replace them with measured values. See PLAN.md.
+
+[data]
+cache_dir = "cache"
+
+[fuel]
+effect_s_per_lap = 0.04        # placeholder: lap time gained per lap as fuel burns
+wear_load_factor_beta = 0.0    # placeholder: extra wear when heavy / green track
+
+[pit]
+loss_green_s = 22.0            # placeholder: pit loss under green flag
+sc_factor = 0.5                # placeholder: pit loss multiplier under Safety Car
+vsc_factor = 0.6               # placeholder: pit loss multiplier under VSC
+
+[laps]
+slow_lap_threshold = 1.07      # drop laps slower than 107% of the run median
+min_long_run_laps = 5          # clean laps in a row to count as a long run
+max_tyre_life_gap = 2          # allowed gap in TyreLife inside one run
+
+[priors]
+current_era_start = 2026       # races from this year on count fully
+old_era_variance_factor = 4.0  # placeholder: variance multiplier for older eras
+history_years = 3              # earlier seasons to look at for the same track
+
+[confidence]
+high_max_sd = 0.02             # placeholder: posterior SD of k (s/lap) for "high"
+medium_max_sd = 0.05           # placeholder: posterior SD of k (s/lap) for "medium"
+
+[strategy]
+min_stops = 1
+max_stops = 3
+min_stint_laps = 5             # placeholder
+pit_window_tolerance_s = 2.0   # placeholder
+top_n = 5
+
+[sensitivity]
+wear_multipliers = [0.5, 0.75, 1.0, 1.25, 1.5]
